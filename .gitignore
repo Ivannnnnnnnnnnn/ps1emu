@@ -1,0 +1,7 @@
+/.vs/
+/vs/bin/
+/vs/build/
+*.vcxproj.user
+*.exe
+*.elf
+**/.vs/
